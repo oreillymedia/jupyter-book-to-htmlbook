@@ -1,11 +1,11 @@
 [tool.poetry]
 name = "jupyter-book-to-htmlbook"
-version = "1.1.2"
+version = "1.2.0"
 description = "A script to convert jupyter book html files to htmlbook for consumption in Atlas"
 authors = ["delfanbaum"]
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.13"
 beautifulsoup4 = "^4.11.1"
 PyYAML = "^6.0"
 jupyter-book = "^1.0.0"
